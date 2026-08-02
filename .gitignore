@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# Internal planning — kept out of the public repo (stealth).
+docs/
+CLAUDE.md
