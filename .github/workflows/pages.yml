@@ -31,8 +31,8 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Site is plain static at the repo root.
-          path: .
+          # Publish only the site/ directory (keeps README, workflows, etc. out of the served site).
+          path: site
 
       - name: Deploy to GitHub Pages
         id: deployment
